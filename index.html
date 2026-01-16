@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mathon - Solve Math Problems with AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>AI Mathon</h1>
+        <p>Unlock the power of AI to solve your math problems effortlessly. Type, upload, or describe your question and get step-by-step solutions!</p>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <h2>Enter Your Math Problem</h2>
+            <textarea id="math-input" placeholder="Type your math question here... e.g., Solve 2x + 3 = 7"></textarea>
+            <div class="upload-options">
+                <label for="photo-upload">Upload Photo:</label>
+                <input type="file" id="photo-upload" accept="image/*">
+                <label for="video-upload">Upload Video:</label>
+                <input type="file" id="video-upload" accept="video/*">
+            </div>
+            <button id="solve-btn">Solve</button>
+        </section>
+
+        <section class="solution-section" id="solution-section" style="display: none;">
+            <h2>Solution</h2>
+            <div class="solution-controls">
+                <button id="summary-btn">Compress to Summary</button>
+                <button id="steps-btn">Show Steps Count</button>
+            </div>
+            <div id="solution-output"></div>
+            <div id="video-solution" style="display: none;">
+                <h3>Step-by-Step Video Explanation</h3>
+                <video controls>
+                    <source src="placeholder-video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Mathon. Powered by AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
